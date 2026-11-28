@@ -16,7 +16,7 @@ on:
 jobs:
   validation:
     name: "Validate Authenticity of Gradle Wrapper"
-    runs-on: ubuntu-latest
+    runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
       - uses: gradle/actions/wrapper-validation@v4
