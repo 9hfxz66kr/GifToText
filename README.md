@@ -1,3 +1,16 @@
+# GifToText
+Aliucord用プラグイン。チャット内のGIFを「gif」の文字に置き換えます。
+
+## インストール方法
+1. Releasesから plugins.zip をダウンロード
+2. スマホの Aliucord/plugins フォルダに、zipをそのまま入れる
+3. Aliucordを再起動し、設定のプラグイン一覧でONにする
+
+## 注意
+自己責任でお使いください。
+
+---
+
 # Aliucord Plugin Repo Template
 
 The official template for a [Aliucord](https://github.com/Aliucord) plugins monorepo.
